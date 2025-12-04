@@ -1,0 +1,10 @@
+# 忽略本地配置
+config.local.json
+
+# 忽略日志
+*.log
+
+# 忽历临时文件
+*.tmp
+*.swp
+.DS_Store
