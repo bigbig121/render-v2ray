@@ -1,0 +1,67 @@
+===============================
+Render V2Ray 连接信息
+===============================
+
+【重要】UUID（已生成）
+UUID: 21735adc-a8a4-4417-84e1-999a1ac89b82
+
+【服务配置】
+端口（内部）: 10000
+端口（外部）: 443
+WebSocket路径: /v2ray
+TLS: 开启
+
+【部署后获取】
+访问地址: https://你的服务名.onrender.com
+（部署完成后替换）
+
+【客户端配置】
+地址: 你的服务名.onrender.com
+端口: 443
+UUID: 21735adc-a8a4-4417-84e1-999a1ac89b82
+加密: auto
+传输协议: ws
+路径: /v2ray
+TLS: 开启
+
+===============================
+部署步骤提醒
+===============================
+
+1. 上传到GitHub
+   - git init
+   - git add .
+   - git commit -m "Initial setup"
+   - git push
+
+2. 在Render部署
+   - 访问 https://dashboard.render.com/
+   - New + → Web Service
+   - 连接GitHub仓库
+   - Instance Type: Free ⭐重要
+
+3. 配置UptimeRobot（防止休眠）
+   - https://uptimerobot.com/
+   - 添加监控
+   - URL: https://你的服务名.onrender.com/v2ray
+   - 间隔: 5分钟
+
+===============================
+免费额度
+===============================
+
+✅ 750小时/月（24小时运行）
+✅ 100GB流量/月
+✅ 完全免费，无需信用卡
+✅ 永久有效
+
+===============================
+注意事项
+===============================
+
+⚠️ 必须选择 Free Instance Type
+⚠️ 配置UptimeRobot防止休眠
+⚠️ 定期更换UUID保证安全
+⚠️ 监控流量使用，不超100GB
+
+生成时间: 2024年12月4日

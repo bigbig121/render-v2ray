@@ -1,0 +1,6 @@
+.git
+.gitignore
+README.md
+*.md
+clash-config*.yaml
+connection-info.txt

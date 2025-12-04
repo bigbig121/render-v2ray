@@ -1,0 +1,16 @@
+# 连接信息（包含敏感数据）
+connection-info.txt
+clash-config.yaml
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
